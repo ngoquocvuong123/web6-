@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nhập môn Web căn bản - Bé Mon</title>
+  <style>
+    body { font-family: sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.7; color: #222; }
+    header { border-bottom: 2px solid #333; padding-bottom: 12px; margin-bottom: 24px; }
+    nav a { margin-right: 16px; text-decoration: none; color: #0066cc; }
+    nav a:hover { text-decoration: underline; }
+    h1 { margin-bottom: 4px; }
+    h2 { margin-top: 32px; border-left: 4px solid #0066cc; padding-left: 10px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+    th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
+    th { background: #f0f0f0; }
+    code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+    footer { border-top: 1px solid #ccc; margin-top: 40px; padding-top: 12px; font-size: 0.85em; color: #555; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nhập môn Web căn bản</h1>
+    <nav>
+      <a href="#internet">Internet</a>
+      <a href="#web">Web</a>
+      <a href="#website">Website</a>
+      <a href="#browser-server">Browser &amp; Server</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="internet">
+      <h2>Internet là gì?</h2>
+      <p>Internet là hệ thống mạng toàn cầu kết nối hàng triệu thiết bị với nhau thông qua giao thức <strong>TCP/IP</strong>. Nó là hạ tầng nền tảng cho mọi dịch vụ số: email, web, chat, streaming…</p>
+    </section>
+
+    <section id="web">
+      <h2>World Wide Web (Web)</h2>
+      <p>Web là một dịch vụ chạy <em>trên</em> Internet, sử dụng giao thức <strong>HTTP/HTTPS</strong> để truyền tải tài liệu HTML giữa trình duyệt và máy chủ. Internet là con đường — Web là một phương tiện chạy trên đó.</p>
+    </section>
+
+    <section id="website">
+      <h2>Website vs Trang web</h2>
+      <table>
+        <thead>
+          <tr><th>Khái niệm</th><th>Giải thích</th><th>Ví dụ</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Website</strong></td>
+            <td>Tập hợp nhiều trang web liên kết nhau dưới một tên miền</td>
+            <td><code>wikipedia.org</code></td>
+          </tr>
+          <tr>
+            <td><strong>Trang web</strong></td>
+            <td>Một tài liệu HTML đơn lẻ hiển thị trên trình duyệt</td>
+            <td>Trang chủ, trang liên hệ…</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="browser-server">
+      <h2>Trình duyệt &amp; Máy chủ</h2>
+      <p><strong>Trình duyệt (Browser)</strong> — phần mềm gửi request HTTP và hiển thị HTML/CSS/JS thành giao diện người dùng. Ví dụ: Chrome, Firefox, Safari.</p>
+      <p><strong>Máy chủ (Web Server)</strong> — hệ thống nhận request từ trình duyệt, xử lý và trả về response. Ví dụ: Nginx, Apache, GitHub Pages.</p>
+      <img src="https://placehold.co/700x160?text=Browser+%E2%86%94+HTTP+%E2%86%94+Server" alt="Sơ đồ Browser giao tiếp với Server" width="100%">
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Bé Mon. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
